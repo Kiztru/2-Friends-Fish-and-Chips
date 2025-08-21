@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet.css">
+    <title>2 Friends: Fish and Chips</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to 2 Friends: Fish and Chips</h1>
+        <nav>
+            <ul>
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="login.html">Login/Register</a></li>
+                <li><a href="branches.html">Branches/Location</a></li>
+                <li><a href="terms.html">Terms and Conditions</a></li>    
+            </ul>
+        </nav>
+    </header>
+
+    <section class="main-content">
+        <img src="fish and chips.jpg" alt="Delicious Fish and Chips">
+
+        <script>
+            var storedUsername = localStorage.getItem("username");
+            document.write("<h1>");
+            if (storedUsername) {
+                document.write("<p>Hello, " + storedUsername);
+            }
+            document.write("</h1>");
+
+        </script>
+
+        <h2>Discover the Taste of Excellence</h2>
+        <p>At 2 Friends: Fish and Chips, we pride ourselves on serving the finest fish and chips in a warm and friendly atmosphere. Our dishes are made with the freshest ingredients to ensure a delightful dining experience for you and your friends.</p>
+        <p>Explore our menu to discover a variety of mouthwatering options that will satisfy your cravings for authentic fish and chips. Whether you're dining in or taking out, we guarantee a taste of excellence in every bite.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 2 Friends: Fish and Chips</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

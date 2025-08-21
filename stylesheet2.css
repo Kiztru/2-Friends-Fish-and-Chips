@@ -1,0 +1,139 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color:whitesmoke; 
+    color: #000;
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    background-image: url("fish and chips.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #FFF;
+    text-align: center;
+    padding: 40px;
+    
+}
+
+nav {
+    margin-top: 100px;
+    
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 10px;
+    background-color: orange;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+nav li {
+    display: inline;
+    margin: 10px;
+    
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    margin: 10px 0;
+  }
+
+main-content {
+    padding: 20px;
+    margin: 40px;
+}
+
+main-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    
+}
+
+footer {
+    background-color: orange;
+    color: #FFF;
+    text-align: center;
+    padding: 1em;
+    position:relative;
+    bottom: 0;
+    width: 100%;
+}
+
+a {
+    color: black; 
+    text-decoration: none;
+}
+
+a img {
+    max-width: 200px;
+    margin-right: 10px;
+  }
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1{
+    background-color: orange;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+h2{
+    background-color: lightblue;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 45px;
+
+}
+
+input[type="submit"]{
+    
+    border-radius: 10px;
+    padding: 5px 10px 5px 10px;
+    border: none;
+    background-color: gray;
+    color: white;
+}
+
+input{
+    border-radius: 5px;
+    border: thick black 2px;
+}
+
+div.gallery{
+padding: 10px;
+border-radius: 5px;
+border: thick 2px black;
+margin: auto;
+float: left;
+}
+
+div.desc{
+    border: dotted black 2px;
+    text-align: center;
+    padding: 5px;
+    
+}
+
+div.gallery img{
+padding: 10px;
+height: 250px;
+width: 250px;
+}
+
